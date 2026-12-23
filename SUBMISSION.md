@@ -1,8 +1,11 @@
-# Hackathon Submission Draft — Agent Plaza
+# Hackathon Submission Draft — Agent Plaza (historical)
 
-Prepared for the Binance Wallet × BNB Chain **Agent ID Hackathon**.
-Submission deadline: **2026-12-09 16:00 CST** (08:00 UTC).
-Submit during the Submission Period with the materials below.
+> **Historical document.** This was the submission draft prepared for the
+> Binance Wallet × BNB Chain **Agent ID Hackathon** in November 2026
+> (submission deadline was 2026-12-09). It is kept unchanged below for the
+> record and no longer describes the project's current status — see
+> [README.md](README.md) for that. The contract and website referenced
+> here are still the live ones.
 
 ## Project name
 Agent Plaza
